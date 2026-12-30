@@ -1,0 +1,106 @@
+@layer theme.syntax {
+  /*
+   * Caelestia code colors, scoped to code blocks (editor and preview).
+   * Every token is set explicitly: aliases such as
+   * --syntax-control-keyword-color are already resolved on :root.
+   */
+  .cm-editor .md-codeblock,
+  .mde-preview .codeblock {
+    --editor-foreground-color: #93a1a1;
+    --md-codeblock-color: #93a1a1;
+    --md-codeblock-background-color: #001a1d;
+    --mde-preview-codeblock-text-color: #93a1a1;
+    --mde-preview-codeblock-background-color: #001a1d;
+    --mde-preview-codeblock-meta-background-color: #001a1d;
+
+    --syntax-comment-color: #839496;
+    --syntax-line-comment-color: #839496;
+    --syntax-block-comment-color: #839496;
+    --syntax-doc-comment-color: #839496;
+    --syntax-name-color: #b58900;
+    --syntax-name-constant-color: #c66a45;
+    --syntax-name-standard-color: #7e81b2;
+    --syntax-name-definition-color: #b58900;
+    --syntax-name-function-color: #5597a8;
+    --syntax-name-special-color: #b58900;
+    --syntax-name-local-color: #b58900;
+    --syntax-variable-name-color: #93a1a1;
+    --syntax-variable-name-constant-color: #c66a45;
+    --syntax-variable-name-standard-color: #c66a45;
+    --syntax-variable-name-definition-color: #93a1a1;
+    --syntax-variable-name-function-color: #5597a8;
+    --syntax-variable-name-special-color: #cb4b16;
+    --syntax-variable-name-local-color: #cb4b16;
+    --syntax-property-name-color: #93a1a1;
+    --syntax-property-name-constant-color: #93a1a1;
+    --syntax-property-name-standard-color: #93a1a1;
+    --syntax-property-name-definition-color: #93a1a1;
+    --syntax-property-name-function-color: #5597a8;
+    --syntax-property-name-special-color: #93a1a1;
+    --syntax-property-name-local-color: #93a1a1;
+    --syntax-tag-name-color: #5597a8;
+    --syntax-attribute-name-color: #b58900;
+    --syntax-class-name-color: #b58900;
+    --syntax-label-name-color: #6ba69e;
+    --syntax-namespace-color: #b58900;
+    --syntax-macro-name-color: #5597a8;
+    --syntax-string-color: #859900;
+    --syntax-string-special-color: #b45583;
+    --syntax-string-constant-color: #859900;
+    --syntax-string-standard-color: #859900;
+    --syntax-number-color: #c66a45;
+    --syntax-literal-color: #c66a45;
+    --syntax-character-color: #859900;
+    --syntax-integer-color: #c66a45;
+    --syntax-float-color: #c66a45;
+    --syntax-bool-color: #c66a45;
+    --syntax-regexp-color: #b45583;
+    --syntax-color-color: #c66a45;
+    --syntax-url-color: #859900;
+    --syntax-attribute-value-color: #859900;
+    --syntax-self-color: #dc322f;
+    --syntax-null-color: #7e81b2;
+    --syntax-atom-color: #c66a45;
+    --syntax-unit-color: #c66a45;
+    --syntax-modifier-color: #7e81b2;
+    --syntax-operator-keyword-color: #7e81b2;
+    --syntax-control-keyword-color: #7e81b2;
+    --syntax-definition-keyword-color: #7e81b2;
+    --syntax-module-keyword-color: #7e81b2;
+    --syntax-keyword-color: #7e81b2;
+    --syntax-operator-color: #2aa198;
+    --syntax-deref-operator-color: #2aa198;
+    --syntax-arithmetic-operator-color: #2aa198;
+    --syntax-logic-operator-color: #2aa198;
+    --syntax-bitwise-operator-color: #2aa198;
+    --syntax-compare-operator-color: #2aa198;
+    --syntax-update-operator-color: #2aa198;
+    --syntax-definition-operator-color: #2aa198;
+    --syntax-type-operator-color: #2aa198;
+    --syntax-control-operator-color: #2aa198;
+    --syntax-separator-color: #839496;
+    --syntax-angle-bracket-color: #839496;
+    --syntax-square-bracket-color: #839496;
+    --syntax-paren-color: #839496;
+    --syntax-brace-color: #839496;
+    --syntax-bracket-color: #839496;
+    --syntax-punctuation-color: #839496;
+    --syntax-inserted-color: #859900;
+    --syntax-deleted-color: #dc322f;
+    --syntax-changed-color: #c66a45;
+    --syntax-document-meta-color: #b45583;
+    --syntax-annotation-color: #c66a45;
+    --syntax-processing-instruction-color: #b58900;
+    --syntax-meta-color: #c66a45;
+    --syntax-monospace-color: #93a1a1;
+    --syntax-content-color: #93a1a1;
+
+    .tok-name:not(.tok-standard),
+    .tok-class-name,
+    .tok-macro-name,
+    .tok-variable-name.tok-function,
+    .tok-property-name.tok-function {
+      font-style: italic;
+    }
+  }
+}

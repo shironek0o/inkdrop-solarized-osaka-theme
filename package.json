@@ -1,0 +1,32 @@
+{
+  "name": "caelestia-solarized-dark",
+  "version": "0.1.0",
+  "description": "Solarized Dark for Inkdrop with Caelestia (Solarized Osaka-like) code block colors",
+  "keywords": [
+    "inkdrop",
+    "theme",
+    "solarized"
+  ],
+  "license": "MIT",
+  "files": [
+    "styles",
+    "palette.json"
+  ],
+  "type": "module",
+  "engines": {
+    "inkdrop": "^6.0.0"
+  },
+  "styleSheets": [
+    "tokens.css",
+    "ui.css",
+    "syntax.css",
+    "preview.css",
+    "codeblock.css"
+  ],
+  "theme": true,
+  "themeAppearance": "dark",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shironek0o/inkdrop-solarized-osaka-theme.git"
+  }
+}
