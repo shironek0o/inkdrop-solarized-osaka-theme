@@ -1,7 +1,7 @@
 {
-  "name": "caelestia-solarized-dark",
-  "version": "0.1.0",
-  "description": "Solarized Dark for Inkdrop with Caelestia (Solarized Osaka-like) code block colors",
+  "name": "solarized-osaka-dark",
+  "version": "0.2.0",
+  "description": "Solarized Osaka dark theme for Inkdrop",
   "keywords": [
     "inkdrop",
     "theme",

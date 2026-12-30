@@ -8,10 +8,10 @@
     --hsl-neutral-400: 186deg 8% 55%; /* fg     */
     --hsl-neutral-500: 196deg 13% 45%; /* base00 */
     --hsl-neutral-600: 194deg 14% 40%; /* base01 */
-    --hsl-neutral-700: 192deg 81% 14%; /* base02 */
-    --hsl-neutral-800: 192deg 100% 11%; /* base03 */
-    --hsl-neutral-900: 192deg 100% 8%; /* (intermediate) */
-    --hsl-neutral-950: 192deg 100% 5%; /* base04 (darkest) */
+    --hsl-neutral-700: 188.9deg 54.0% 17.06%; /* #143c43 borders, selection */
+    --hsl-neutral-800: 189.5deg 73.1% 10.20%; /* #07272d note list, panels */
+    --hsl-neutral-900: 186.2deg 100.0% 5.69%; /* #001a1d editor */
+    --hsl-neutral-950: 188.2deg 100.0% 4.31%; /* #001316 menus, inputs */
 
     /* Blue — primary, links, sidebar selection, note-list date, info */
     --hsl-blue-50: 206deg 100% 92.2%;

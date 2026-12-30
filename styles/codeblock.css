@@ -11,7 +11,9 @@
     --md-codeblock-background-color: #001a1d;
     --mde-preview-codeblock-text-color: #93a1a1;
     --mde-preview-codeblock-background-color: #001a1d;
-    --mde-preview-codeblock-meta-background-color: #001a1d;
+    --mde-preview-codeblock-meta-background-color: #07272d;
+    --mde-preview-codeblock-border-color: #143c43;
+    --md-codeblock-border-color: #143c43;
 
     --syntax-comment-color: #839496;
     --syntax-line-comment-color: #839496;
