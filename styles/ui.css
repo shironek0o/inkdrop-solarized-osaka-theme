@@ -177,13 +177,24 @@
     Acrylic background window
   --------------------*/
 
-  :root:has(body.acrylic-window) {
+  /*
+   * Acrylic (macOS / Windows 11) and transparent windows (Linux, enabled with
+   * core.mainWindow.transparent).
+   */
+  :root:has(body.acrylic-window, body.transparent) {
     --page-background: transparent;
     --sidebar-background: hsl(var(--hsl-neutral-800) / 50%);
     --note-list-bar-background: hsl(var(--hsl-neutral-900) / 70%);
-    --editor-background: hsl(var(--hsl-neutral-900) / 90%);
+    --editor-background: hsl(var(--hsl-neutral-900) / 85%);
     --inline-dropdown-menu-background: hsl(var(--hsl-neutral-900));
     --vertical-menu-background: hsl(var(--hsl-neutral-900));
+  }
+
+  /* Linux has no built-in blur, so keep more of the surface opaque */
+  :root:has(body.transparent:not(.acrylic-window)) {
+    --sidebar-background: hsl(var(--hsl-neutral-800) / 80%);
+    --note-list-bar-background: hsl(var(--hsl-neutral-900) / 85%);
+    --editor-background: hsl(var(--hsl-neutral-900) / 88%);
   }
 
   :root:has(body.acrylic-window.platform-win32) {

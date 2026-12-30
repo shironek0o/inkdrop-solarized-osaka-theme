@@ -243,7 +243,7 @@
     --syntax-invalid-border-bottom: 1px dotted var(--color-red-500);
   }
 
-  :root:has(body.acrylic-window) {
+  :root:has(body.acrylic-window, body.transparent) {
     --editor-background-color: transparent;
   }
 }
