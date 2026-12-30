@@ -1,23 +1,15 @@
-# inkdrop-solarized-osaka-theme
+# Solarized Osaka Dark Theme for Inkdrop
 
-Solarized Osaka Theme for Inkdrop, installed as `solarized-osaka-dark`.
-
-A dark theme for [Inkdrop](https://www.inkdrop.app/) v6.
-
-Based on the official Solarized Dark theme, with deeper Solarized Osaka-like
-backgrounds (`#001A1D` editor) and Caelestia VS Code colors in code blocks, in
-both the editor and the preview.
-
-Colors for code blocks live in `styles/codeblock.css`.
+Deep Solarized Osaka-style dark theme for [Inkdrop](https://www.inkdrop.app/),
+styling the UI, syntax highlighting, and Markdown preview all in one theme.
 
 ## Installation
 
 ```sh
-git clone https://github.com/shironek0o/inkdrop-solarized-osaka-theme.git \
-  ~/.config/inkdrop/packages/solarized-osaka-dark
+ipm install solarized-osaka-dark
 ```
 
-Then select `solarized-osaka-dark` in Preferences → Themes.
+Enable it from Preferences → Themes.
 
 ## Credits
 
